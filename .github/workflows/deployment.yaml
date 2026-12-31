@@ -64,6 +64,7 @@ jobs:
       container-name: ${{ inputs.image }}
       context: ./${{ inputs.image }}
       file: ./${{ inputs.image }}/Dockerfile
+      branch: ${{ inputs.tag || 'main' }}
     secrets: inherit
 
 concurrency:
